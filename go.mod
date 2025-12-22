@@ -3,7 +3,7 @@ module github.com/goal-web/config
 go 1.25.0
 
 require (
-	github.com/BurntSushi/toml v1.5.0
+	github.com/BurntSushi/toml v1.6.0
 	github.com/goal-web/application v0.5.4
 	github.com/goal-web/contracts v0.5.4
 	github.com/goal-web/supports v0.5.10
